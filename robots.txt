@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sunilkatariya2004.github.io/rise-beyond/sitemap.xml
